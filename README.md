@@ -1,5 +1,5 @@
 # Não sei muito bem como começar, mas vou me apresentar como KERNEL, prazer em conhece-los.
-**Em busca de novos desafios na área de tecnologia e suporte tecnico, mas o que eu tenho curiosidade de saber como funciona por trás é cybersegurança(cybersecurity).**
+**Em busca de novos desafios na área de tecnologia e suporte tecnico, mas o que eu tenho curiosidade de saber como funciona é cybersegurança(cybersecurity).**
 Sou curioso desde criança, embora sejam meus materiais lidei com problemas como conserto de vídeo-games, televisões até mesmo um erro famoso de XBOX360 0003, estudo por conta própria cybersecurity, busco uma oportunidade de aprender realmente como funciona essa área de trabalho, estou disposto ao aprendizado e à disciplina para evoluir proficionalmente em uma equipe técnica.
 
 ### o que eu já sei fazer: 
